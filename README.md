@@ -84,8 +84,8 @@ DripSync has the potential to evolve into a complete AI-powered fashion ecosyste
 
 ## 👩‍💻 Author
 
-**Jyoti Chavan**  
+Pranavi Baad
 AI & Full Stack Developer  
 
-GitHub: https://github.com/chavanjyoti2604
+GitHub: https://github.com/PranaviBaad04/DripSync_Repo
 
